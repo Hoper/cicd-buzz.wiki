@@ -42,3 +42,36 @@ def generate_buzz():
 if __name__ == "__main__":
     print(generate_buzz())    # тут есть отличие для версий python 2 и 3. для v2 (умирает) будет: print generate_buzz()
 ```
+Также создайте в этой директории пустой файл ‘__init__.py’. Он должен быть пустым.
+Если в директории buzz выполнить скрипт generator.py получим что то вроде ->
+generator.py
+```
+[cicd-buzz/buzz] $ python generator.py
+End-To-End Devops Enormously Boosts Continuous Testing
+```
+каждый раз фраза будет разной...
+## 2. создаем автоматизированные тесты
+Для размещения unit-тестов создайте в корневой директории проекта папку ‘tests’. Представленный ниже код сохраните в файл ‘test_generator.py’:
+```
+import unittest
+
+from buzz import generator
+
+def test_sample_single_word():
+    l = ('foo', 'bar', 'foobar')
+    word = generator.sample(l)
+    assert word in l
+
+def test_sample_multiple_words():
+    l = ('foo', 'bar', 'foobar')
+    words = generator.sample(l, 2)
+    assert len(words) == 2
+    assert words[0] in l
+    assert words[1] in l
+    assert words[0] is not words[1]
+
+def test_generate_buzz_of_at_least_five_words():
+    phrase = generator.generate_buzz()
+    assert len(phrase.split()) >= 5
+```
+Тесты мы будем запускать с помощью фреймворка `pytest`. Для его установки потребуется Python Virtual Environment virtualenv. Сначала убедитесь, что у вас установлен [virtualenv](https://gist.github.com/Geoyi/d9fab4f609e9f75941946be45000632b) . Далее выполните следующую команду в корневой директории проекта:
