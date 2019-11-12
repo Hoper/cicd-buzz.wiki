@@ -75,3 +75,15 @@ def test_generate_buzz_of_at_least_five_words():
     assert len(phrase.split()) >= 5
 ```
 Тесты мы будем запускать с помощью фреймворка `pytest`. Для его установки потребуется Python Virtual Environment virtualenv. Сначала убедитесь, что у вас установлен [virtualenv](https://gist.github.com/Geoyi/d9fab4f609e9f75941946be45000632b) . Далее выполните следующую команду в корневой директории проекта:
+``` 
+[cicd-buzz] $ virtualenv venv 
+```
+В результате будет создана новая директория 'venv'. Чтобы начать использование этого окружения, выполните:
+```
+[cicd-buzz] $ source venv/bin/activate
+(venv) [cicd-buzz] $
+```
+Далее создайте файл под названием ‘requirements.txt’ и пропишите там зависимость от pytest:
+```
+pytest==3.0.6
+```
