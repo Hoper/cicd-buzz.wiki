@@ -12,4 +12,4 @@ _В процессе разбора были выявлены неточност
 6. [Превратим программу на Python в веб-приложение.](https://github.com/DenisPlastinin/cicd-buzz/wiki/6.-%D0%9F%D1%80%D0%B5%D0%B2%D1%80%D0%B0%D1%89%D0%B0%D0%B5%D0%BC-buzz-%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80-%D0%B2-%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%D0%B5-%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5)
 7. [Создадим Docker-образ для приложения.](https://github.com/DenisPlastinin/cicd-buzz/wiki/7.-%D0%9A%D0%BE%D0%BD%D1%82%D0%B5%D0%B9%D0%BD%D0%B5%D1%80%D0%B8%D0%B7%D0%B8%D1%80%D1%83%D0%B5%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-docker)
 8. [Разместим Docker-образ на Docker Hub.](https://github.com/DenisPlastinin/cicd-buzz/wiki/8.-%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-%D0%BD%D0%B0-Docker-Hub)
-9. Развернем Docker-образ на Heroku.
+9. [Развернем Docker-образ на Heroku.](https://github.com/DenisPlastinin/cicd-buzz/wiki/9.--%D0%A0%D0%B0%D0%B7%D0%B2%D0%B5%D1%80%D1%82%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-Heroku)
