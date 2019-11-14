@@ -14,4 +14,4 @@ _В процессе разбора были выявлены неточност
 8. [Разместим Docker-образ на Docker Hub.](https://github.com/DenisPlastinin/cicd-buzz/wiki/8.-%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-%D0%BD%D0%B0-Docker-Hub)
 9. [Развернем Docker-образ на Heroku.](https://github.com/DenisPlastinin/cicd-buzz/wiki/9.--%D0%A0%D0%B0%D0%B7%D0%B2%D0%B5%D1%80%D1%82%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-Heroku)
 10. [CI/CD для победы](https://github.com/DenisPlastinin/cicd-buzz/wiki/10.-CI-CD-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B)
-11. В другие облака...
+11. [В другие облака...](https://github.com/DenisPlastinin/cicd-buzz/wiki/11.-%D0%92-%D0%B4%D1%80%D1%83%D0%B3%D0%B8%D0%B5-%D0%BE%D0%B1%D0%BB%D0%B0%D0%BA%D0%B0)
